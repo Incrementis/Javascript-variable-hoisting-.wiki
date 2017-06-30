@@ -29,7 +29,7 @@ function outerFunction()
 
 outerFunction();
 ```
-There are in sum three variables within _**outerFunction**_. Two of those can be reached by it but _**innerFunction**_ does not allow an access to its own declared variables, because of _function scoped_ property. In consequence there will be a _ReferenceError_ when trying to access varaible _**t**_. Also variable _**n**_ is used before it is declared which does not result into an error.
+There are in sum three variables within _**outerFunction**_. Two of those can be reached by it, but _**innerFunction**_ does not allow an access to its own declared variables, because of _function scoped_ property. In consequence there will be a _ReferenceError_ when trying to access varaible _**t**_. Also variable _**n**_ is used before it is declared which does not result into an error.
 
 In short - Hoisting is the behaviour of Javascript-interpreter by how it handles declaration of variables and functions within functions.
 
