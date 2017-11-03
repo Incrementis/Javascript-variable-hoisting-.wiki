@@ -1,5 +1,9 @@
 # Welcome to the Javascript-variable-hoisting- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Variable [hoisting](https://www.w3schools.com/js/js_hoisting.asp) in Javascript describes the usage of variables within a scope. There are different scopes in Javascript and the language supports _lexical scoping_ but not _block scoping_ which means that variables are _function-scoped_ rather than _block-scoped_. 
 
 An example for function scoped could be:
